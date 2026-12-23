@@ -1,1 +1,6 @@
 google.com, pub-2381409143783908, DIRECT, f08c47fec0942fa0
+# Liftoff Monetize
+vungle.com, 6b23f245dcb2a039ca70e2ad, DIRECT, c107d686becd2d77
+liftoff.ai, 6b23f245dcb2a039ca70e2ad, DIRECT, c107d686becd2d77
+# Unity Ads
+unity.com, 11270056018612, DIRECT, 96cabb5fbdde37a7
