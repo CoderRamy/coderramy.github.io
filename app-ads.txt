@@ -4,3 +4,5 @@ vungle.com, 6b23f245dcb2a039ca70e2ad, DIRECT, c107d686becd2d77
 liftoff.ai, 6b23f245dcb2a039ca70e2ad, DIRECT, c107d686becd2d77
 # Unity Ads
 unity.com, 11270056018612, DIRECT, 96cabb5fbdde37a7
+# Pangle
+pangleglobal.com, 5048584, DIRECT
